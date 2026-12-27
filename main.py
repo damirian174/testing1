@@ -18,7 +18,7 @@ Base.metadata.create_all(engine)
 Read_twotable()
 Read_order()
 
-# Create()
+Create()
 print('выберите операции ниже')
 g = int(input('выберите действия 1- прочитать данные пользователей 2- другое: '))
 if g==1:
